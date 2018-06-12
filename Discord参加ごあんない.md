@@ -7,5 +7,6 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 まず, https://discordapp.com/invite/ScdfKaN にアクセスしてください.以降は Discord のアカウントをお持ちの方
 
 ## Discord のアカウントをお持ちでない方
-![](https://wwawing.com/wiki-img/discord-sign-in.png)
+<img src="https://wwawing.com/wiki-img/discord-sign-in.png" alt="ログイン" width="300">
+
 使用したいハンドルネームを記入し、「続ける」を押します
