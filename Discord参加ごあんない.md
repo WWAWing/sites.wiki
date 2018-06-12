@@ -10,3 +10,8 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 <img src="https://wwawing.com/wiki-img/discord-sign-in.png" alt="ログイン" width="300">
 
 使用したいハンドルネームを記入し、「続ける」を押します
+
+<img src="https://wwawing.com/wiki-img/discord-sign-in-2.png" alt="captcha" width="300">
+
+「私はロボットではありません」にチェックを入れます
+
