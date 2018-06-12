@@ -14,18 +14,18 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 
 「私はロボットではありません」にチェックを入れます
 
-<img src="https://wwawing.com/wiki-img/discord-sign-in-3.png" alt="captcha" width="300">
+<img src="https://wwawing.com/wiki-img/discord-sign-in-3.png" alt="mail" width="300">
 
 ログインに使用するメールアドレスとパスワードを設定します
 
-<img src="https://wwawing.com/wiki-img/discord-sign-in-4.png" alt="captcha" width="300">
+<img src="https://wwawing.com/wiki-img/discord-sign-in-4.png" alt="desktop-dialog" width="300">
 
 Discordのデスクトップアプリのダウンロードを促す画面です。Discordにはデスクトップアプリがあり、ブラウザを別途立ち上げなくても利用できますが、
 そのままブラウザで利用することもできます。デスクトップアプリが不要な場合には右上の×ボタンを押してください。必要な場合は、緑色のボタンを押してダウンロードしてください。
 
 続いて、先程入力されたメールアドレスにDiscordからのメールが届いていることを確認してください。 2018年6月現在、件名は `Verify Email Address for Discord` になっています。
 
-<img src="https://wwawing.com/wiki-img/discord-sign-in-5.png" alt="captcha" width="300">
+<img src="https://wwawing.com/wiki-img/discord-sign-in-5.png" alt="mail" width="300">
 
 開いたメールの「メールアドレスを確認する」を押します。
 
