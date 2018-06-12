@@ -1,5 +1,5 @@
 WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場としてチャットツール [Discord](https://discordapp.com/) のサーバーを開放して
-おります。
+おります。 
 
 ※情報は2018年6月12日現在のものです。
 
@@ -18,6 +18,11 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 <img src="https://wwawing.com/wiki-img/discord-sign-in-3.png" alt="captcha" width="300">
 
 ログインに使用するメールアドレスとパスワードを設定します
+
+<img src="https://wwawing.com/wiki-img/discord-sign-in-4.png" alt="captcha" width="300">
+
+Discordのデスクトップアプリのダウンロードを促す画面です。Discordにはデスクトップアプリがあり、ブラウザを別途立ち上げなくても利用できますが、
+そのままブラウザで利用することもできます。デスクトップアプリが不要な場合には右上の×ボタンを押してください。必要な場合は、緑色のボタンを押してダウンロードしてください。
 
 
 
