@@ -4,7 +4,6 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 ※情報は2018年6月12日現在のものです。
 
 # 参加方法
-まず, https://discordapp.com/invite/ScdfKaN にアクセスしてください.以降は Discord のアカウントをお持ちの方
 
 ## Discord のアカウントをお持ちでない方
 <img src="https://wwawing.com/wiki-img/discord-sign-in.png" alt="ログイン" width="300">
@@ -34,3 +33,9 @@ Discordのデスクトップアプリのダウンロードを促す画面です�
 
 開いた画面左側の下記のアイコンをクリックすると、参加できます。
 （アイコンをWWAのものにするか調整中）
+
+## Discord のアカウントを既にお持ちの方
+1. https://discordapp.com/login にアクセスしてログインしてください。
+2. 画面左側サーバ一覧の下にある「+」を押してください
+3. 「参加」を選んでください
+4. 招待リンク https://discordapp.com/invite/ScdfKaN を入力してください
