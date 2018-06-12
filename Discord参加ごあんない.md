@@ -6,6 +6,8 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 # 参加方法
 
 ## Discord のアカウントをお持ちでない方
+
+### 仮登録
 <img src="https://wwawing.com/wiki-img/discord-sign-in.png" alt="ログイン" width="300">
 
 使用したいハンドルネームを記入し、「続ける」を押します
@@ -23,6 +25,7 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 Discordのデスクトップアプリのダウンロードを促す画面です。Discordにはデスクトップアプリがあり、ブラウザを別途立ち上げなくても利用できますが、
 そのままブラウザで利用することもできます。デスクトップアプリが不要な場合には右上の×ボタンを押してください。必要な場合は、緑色のボタンを押してダウンロードしてください。
 
+### 本登録
 続いて、先程入力されたメールアドレスにDiscordからのメールが届いていることを確認してください。 2018年6月現在、件名は `Verify Email Address for Discord` になっています。
 
 <img src="https://wwawing.com/wiki-img/discord-sign-in-5.png" alt="mail" width="300">
