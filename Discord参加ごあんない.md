@@ -6,6 +6,7 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 # 参加方法
 
 ## Discord のアカウントをお持ちでない方
+Discord へのユーザ登録をお願いしております。一度登録すると、メールアドレスとパスワードで[ログイン](https://discordapp.com/login)することによりいつでもWWAの交流の場にアクセスできます。ブラウザの他, デスクトップアプリ, スマホアプリ(Android, iOS)から利用することもできます。
 
 ### 仮登録
 <img src="https://wwawing.com/wiki-img/discord-sign-in.png" alt="ログイン" width="300">
