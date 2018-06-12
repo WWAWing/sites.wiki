@@ -28,7 +28,7 @@ Discordのデスクトップアプリのダウンロードを促す画面です�
 ### 本登録
 続いて、先程入力されたメールアドレスにDiscordからのメールが届いていることを確認してください。 2018年6月現在、件名は `Verify Email Address for Discord` になっています。
 
-<img src="https://wwawing.com/wiki-img/discord-sign-in-5.png" alt="mail" width="300">
+<img src="http://wwawing.com/wiki-img/discord-sign-in-5.png" alt="mail" width="300">
 
 開いたメールの「メールアドレスを確認する」を押します。
 
