@@ -15,3 +15,9 @@ WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場と
 
 「私はロボットではありません」にチェックを入れます
 
+<img src="https://wwawing.com/wiki-img/discord-sign-in-3.png" alt="captcha" width="300">
+
+ログインに使用するメールアドレスとパスワードを設定します
+
+
+
