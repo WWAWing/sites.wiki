@@ -88,4 +88,4 @@ Discordには、アプリが提供されています。スマートフォンに�
 ### チャンネルを検索したい！
 上部の 🔍 マークから検索ができます。
 
-![検索ボックスのスクリーンショット](https://user-images.githubusercontent.com/12381375/42121826-6600bdb8-7c71-11e8-90ed-c71b04d22058.png)
+![検索ボックスのスクリーンショット](https://user-images.githubusercontent.com/12381375/42121846-b157ff42-7c71-11e8-8548-88de2e8682c5.png)
