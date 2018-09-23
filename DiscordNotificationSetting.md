@@ -16,7 +16,11 @@ Discord サーバー「World Wide Adventure」(WWAコミュニティ) では、�
 
 メニューが表示されます。このうち、「通知設定」を選択します。
 
+![discord_notification_settings_button](https://user-images.githubusercontent.com/12381375/45923565-d3539c00-bf24-11e8-9ab9-33e56c83e49e.png)
+
 通知設定の画面が表示されます。
+
+![discord_notification_settings](https://user-images.githubusercontent.com/12381375/45923566-d5b5f600-bf24-11e8-80b0-faafb2667149.png)
 
 ## 通知設定について
 - World Wide Adventure からの通知を無効にする
@@ -33,5 +37,10 @@ Discord サーバー「World Wide Adventure」(WWAコミュニティ) では、�
 ## @everyone と @here について
 Discord には、コミュニティのメンバー全員に通知が届くメンション @everyone と @here が用意されています。
 
-- @everyone ... コミュニティのメンバー全員に通知が届きます。ただし、通知を受け取らないように設定している場合は届きません。
-- @here ... Discordを開いている、オンラインのメンバーに通知が届きます。Discordを開いていないメンバーには届きません。
+- @everyone ... 投稿したチャンネルが見れる **メンバー全員** に通知が届きます。ただし、通知を受け取らないように設定している場合は届きません。
+- @here ... **Discordを開いている、オンラインのメンバー** に通知が届きます。Discordを開いていないメンバーには届きません。
+
+それぞれ下記のように利用することができます。
+
+- @everyone: WWAコミュニティ内での大事なお知らせ
+- @here: 少人数でもいいので、できるだけ速くメンバーからの意見が欲しい場合(通知が届く範囲は @everyone よりも狭いです)
