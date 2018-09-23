@@ -12,7 +12,7 @@ Discord サーバー「World Wide Adventure」(WWAコミュニティ) では、�
 
 チャンネル一覧の一番上にある「**World Wide Adventure**」の横にある三点マーク(PCでは矢印マーク)を押します。
 
-![discord_server_settings_button](https://user-images.githubusercontent.com/12381375/45923627-2712b500-bf26-11e8-92a0-1f1f9bb5ddf6.png)
+![discord_server_settings_button](https://user-images.githubusercontent.com/12381375/45923702-f895d980-bf27-11e8-9b1d-61a0388de23e.png)
 
 メニューが表示されます。このうち、「通知設定」を選択します。
 
