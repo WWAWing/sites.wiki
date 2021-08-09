@@ -1,4 +1,4 @@
-WWA Wing Team ならびに WWA FanSquare では、みなさまの交流の場としてチャットツール [Discord](https://discordapp.com/) のサーバーを開放して
+WWA FanSquare では、みなさまの交流の場としてチャットツール [Discord](https://discordapp.com/) のサーバーを開放して
 おります。 
 
 ※情報は2018年6月12日現在のものです。
